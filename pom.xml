@@ -24,6 +24,7 @@
         <module>common</module>
         <module>worker</module>
         <module>api</module>
+        <module>engine</module>
     </modules>
 
     <properties>
